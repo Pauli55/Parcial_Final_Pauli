@@ -56,6 +56,3 @@ export async function assignStudents(programId: string, studentIds: string[], to
 }
 
 export type { NewProgram, Program };
-
-
-export type { NewProgram, Program };
