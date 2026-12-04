@@ -46,13 +46,6 @@ export async function createProgram(program: NewProgram, token: string) {
 }
 
 // TODO Reto 4: assignStudents(programId, studentIds, token) -> PATCH /program/:id/students
-export async function assignStudents(programId: string, studentIds: string[], token: string) {
-  const { data } = await api.patch<Program>(
-    `/program/${encodeURIComponent(programId)}/students`,
-    { studentIds },
-    { headers: { Authorization: `Bearer ${token}` } }
-  );
-  return data;
-}
+
 
 export type { NewProgram, Program };

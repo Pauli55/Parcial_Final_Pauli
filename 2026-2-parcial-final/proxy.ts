@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 // TODO Reto 4: protege las rutas de programas (revisa tambien el matcher)
-const PROTECTED_PATH=["/students", "/counter"];
+const PROTECTED_PATH=["/students", "/counter", "/programs"];
 const AUTH_PAGES=["/login", "/register"];
 
 export function proxy(request : NextRequest){
@@ -23,5 +23,5 @@ export function proxy(request : NextRequest){
 }
 
 export const config = {
-    matcher : ["/students/:path*", "/counter", "/login", "/register"]
+    matcher : ["/students/:path*", "/progrmas/:path*", "/counter", "/login", "/register"]
 }
